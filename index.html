@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0F7C8A" id="meta-theme-color" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="قسطچی" />
+  <meta name="description" content="قسطچی — مدیریت هوشمند اقساط، وام‌ها، حساب‌ها، تراکنش‌ها، پیامک‌های بانکی و قرض و قوله" />
+  <title>قسطچی — مدیریت اقساط و مالی</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./assets/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles/app.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Desktop / Tablet Navigation Rail -->
+    <aside class="nav-rail" id="nav-rail" aria-label="منوی اصلی"></aside>
+
+    <div class="main-column">
+      <!-- Sticky Top App Bar -->
+      <header class="top-bar">
+        <div class="brand-group">
+          <div class="brand-icon">
+            <img src="./assets/icons/icon-192.png" alt="لوگوی قسطچی" />
+          </div>
+          <div>
+            <div class="brand-title">قسطچی</div>
+            <div class="brand-date" id="top-date"></div>
+          </div>
+        </div>
+
+        <div class="top-actions">
+          <button type="button" class="sync-pill offline" id="btn-sync-pill" aria-label="وضعیت همگام‌سازی ابری"></button>
+          <button type="button" class="icon-btn" id="btn-theme-toggle" aria-label="تغییر تم روشن و تیره" title="تغییر تم"></button>
+          <button type="button" class="icon-btn" id="btn-settings" aria-label="تنظیمات و پشتیبان‌گیری" title="تنظیمات و پشتیبان‌گیری">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Dynamic Top Banners (PWA Install + Clipboard Bank SMS) -->
+      <div class="banner-slot" id="banner-slot"></div>
+
+      <!-- Active Screen Content -->
+      <main class="viewport" id="main-viewport"></main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav" id="bottom-nav" aria-label="ناوبری پایین"></nav>
+  </div>
+
+  <!-- Primary FAB -->
+  <button type="button" class="fab" id="main-fab"></button>
+
+  <!-- Modal & Confirm Hosts -->
+  <div id="modal-host"></div>
+  <div id="confirm-host"></div>
+  <div class="toast-host" id="toast-host" aria-live="polite"></div>
+
+  <!-- Hidden file input for JSON import -->
+  <input type="file" id="json-file-input" accept="application/json,.json,text/plain" style="display:none" />
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "قسطچی — مدیریت اقساط و مالی",
+  "short_name": "قسطچی",
+  "description": "مدیریت هوشمند اقساط، وام‌ها، حساب‌ها، تراکنش‌ها، پیامک‌های بانکی و قرض و قوله با تقویم شمسی و حالت آفلاین",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F1F7F8",
+  "theme_color": "#0F7C8A",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "share_target": {
+    "action": "./index.html",
+    "method": "GET",
+    "params": {
+      "title": "sms_sender",
+      "text": "sms_text",
+      "url": "sms_url"
+    }
+  }
+}
